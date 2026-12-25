@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daniel Kwun</title>
+<meta name="description" content="DK is a product builder who wants to make healthcare accessible to all.">
+<meta property="og:title" content="Daniel Kwun">
+<meta property="og:description" content="DK is a product builder who wants to make healthcare accessible to all.">
+<meta property="og:image" content="https://dkwun.com/dk.jpg">
+<meta property="og:url" content="https://dkwun.com/">
+<link rel="icon" href="dk.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+<!--
+  HOW TO EDIT
+  Paragraph:   <p>your words</p>
+  Link:        <a href="https://...">words</a>
+  Backstory:   write it in a <template id="name"> at the bottom of this file.
+               Then open it with <span data-story="name">words</span>
+  Picture:     put the file in the img folder, then in a backstory add
+               <figure><img src="img/file.webp" alt="what it shows"><figcaption>caption</figcaption></figure>
+-->
+
+<img class="me" src="dk.jpg" alt="DK" width="82" height="82">
+
+<p>Hi, I'm DK.</p>
+
+<p>I've <span data-story="military">interpreted for a four-star general</span>, <span data-story="nomad">reverse engineered Uber's surge pricing</span>, lived out of a suitcase for three years, and been held up at gunpoint. I also helped put <span data-story="instacart">a banana in the Super Bowl</span>.</p>
+
+<p>What drives me is making healthcare accessible to all. I want to build products that save a billion lives.</p>
+
+<p class="label">Past work</p>
+
+<ul class="things years">
+<li><span data-story="instacart">Instacart</span> <i>Product manager. Started the Health team.</i> <time>2022–2026</time></li>
+<li><span data-story="nomad">Nomad Rides</span> <i>Three of us grew it to 300,000 rides, then sold it. YC S19.</i> <time>2019–2022</time></li>
+<li><span data-story="military">ROK Military</span> <i>Interpreter for the Commanding General of the Armed Forces Medical Command.</i> <time>2016–2018</time></li>
+</ul>
+
+<p class="label">Things I've tinkered with</p>
+
+<ul class="things">
+<li><span data-story="basil">Basil Health</span> An AI health team you can text.</li>
+<li><span data-story="biblepet">Bible Pet</span> Pokémon Go for the Bible.</li>
+<li><span data-story="prayforme">PrayForMe</span> A place to pray with other Christians. My TikToks for it have 600,000+ views.</li>
+<li><span data-story="oaktree">Oaktree EHR</span> Medical records for a clinic that serves Haitian refugees.</li>
+<li><span>Angel investing</span> All of them went to zero lol.</li>
+</ul>
+
+<p>I went to TJHSST and Brown, and I live in New York.</p>
+
+<p>The best way to reach me is <a href="mailto:dankwun@gmail.com">dankwun@gmail.com</a>. I'm also on <a href="https://twitter.com/_dkwun">Twitter</a> and <a href="https://www.linkedin.com/in/danielkwun/">LinkedIn</a>.</p>
+
+<p class="verse">"And they that shall be of thee shall build the old waste places: thou shalt raise up the foundations of many generations; and thou shalt be called, The repairer of the breach, The restorer of paths to dwell in."<br>Isaiah 58:12</p>
+
+</main>
+<!-- BACKSTORIES. Each one opens under its row. Add as many paragraphs and pictures as you want. -->
+
+<template id="instacart">
+<h2>Instacart</h2>
+<p>I spent four years here and started the Health team. I helped build <a href="https://company.instacart.com/tech-innovation/scaling-catalog-attribute-extraction-with-multi-modal-llms">an AI system</a> that reads product photos and labels, so you can shop for what your body needs.</p>
+<figure><img src="img/instacart-smart-shop.webp" alt="Health preferences in the Instacart app"><figcaption>Health preferences in the app.</figcaption></figure>
+<p>I also worked on Preference Picker, which lets you choose how ripe your bananas are. It ended up in <a href="https://company.instacart.com/pressreleases/instacart-goes-bananas-in-super-bowl-lx-ad">a Super Bowl ad</a>.</p>
+<figure><img src="img/instacart-preference-picker.webp" alt="Preference Picker"><figcaption>The banana picker.</figcaption></figure>
+<figure><img src="img/instacart-dk.webp" alt="DK with a cart at the Instacart office"><figcaption>At the office.</figcaption></figure>
+</template>
+
+<template id="military">
+<h2>Interpreting for generals</h2>
+<p>I served in the South Korean military as the interpreter for the Commanding General of the Armed Forces Medical Command.</p>
+<p>I interpreted for US leaders like General Brooks, who commanded the Combined Forces Command, and Lieutenant General West, the US Army Surgeon General.</p>
+<p>The Command Surgeon of the United Nations Command gave me a Certificate of Appreciation.</p>
+</template>
+
+<template id="nomad">
+<h2>How we hacked Uber's surge</h2>
+<p>I half-dropped out of Brown to help start Nomad Rides, a ride-hailing app for college campuses. I drove 18 hours a day and pitched 5,000 Uber drivers across the country. Then Uber's surge started to kill us.</p>
+<p>At the Big 10 schools, a $7 ride could jump to $60 on a Thursday night. Our drivers would leave for Uber, and students would flood into our app looking for a $5.50 ride. We could only pick up about 10% of them.</p>
+<p>We needed our own surge pricing. Uber had teams of researchers for this. We had two self-taught engineers, and I was one of them. I remember thinking this might be the end of our company.</p>
+<p>So we found a way to read Uber's prices. We split each campus into small boxes and checked a few routes in each one every 1-2 minutes. If a box was surging, we set our price at 80% of Uber's.</p>
+<figure><img src="img/nomad-map.webp" alt="Map of Penn State split into ten boxes"><figcaption>Our boxes at Penn State.</figcaption></figure>
+<p>One Friday, I sat from 6 PM to 4 AM checking every ride against Uber by hand. It worked, and we never had to change a line of it.</p>
+<p>I wrote more about it <a href="https://dkwun.substack.com/p/incompetence-as-your-competitive">here</a>.</p>
+</template>
+
+<template id="basil">
+<h2>Why I'm building Basil</h2>
+<p>Basil is an AI health team you can text.</p>
+<figure><img class="tall" src="img/basil.webp" alt="A text thread with Basil about blood pressure"></figure>
+</template>
+
+<template id="biblepet">
+<h2>Why I built Bible Pet</h2>
+<p>Jesus told a story about a shepherd with 100 sheep. One went missing, and he left the 99 to go find her. That's the whole idea.</p>
+<figure><img class="tall" src="img/biblepet-2.webp" alt="A lost sheep in a chapter of Matthew"></figure>
+<p>There's a lost sheep hiding in each of the Bible's 1,189 chapters. You find her by reading it.</p>
+<figure><img class="tall" src="img/biblepet-3.webp" alt="The flock of sheep you have found"></figure>
+<p>You can try it <a href="https://www.jesusprayforme.com">here</a>.</p>
+</template>
+
+<template id="prayforme">
+<h2>Why I built PrayForMe</h2>
+<p>On a medical mission trip in Guatemala, I met a woman who was four months pregnant and crushed by the memory of two children she had lost. My Spanish was broken, and she spoke no English. All I could do was place a hand on her shoulder and cry, "Abba, Abba!"</p>
+<p>Isaiah 41:13 rang in my heart: "Do not fear; I will help you." She wept, and in those tears we both felt a peace beyond language.</p>
+<figure><img src="img/mission.webp" alt="DK kneeling to wash a girl's feet"><figcaption>On a medical mission trip.</figcaption></figure>
+<p>That moment reminded me that sometimes all a hurting soul needs is one real prayer offered in love.</p>
+<p>Back home, I longed to give that same closeness to people who aren't standing in the same room. So I built PrayForMe, where anyone can share what's on their heart and have others pray for them.</p>
+<p>An app can't replace being there face to face. But it can bridge oceans, languages, and late-night loneliness.</p>
+<figure><img src="img/tiktok.webp" alt="DK's most watched TikTok videos"><figcaption>I also prayed for people on TikTok. Those videos have over 600,000 views.</figcaption></figure>
+</template>
+
+<template id="oaktree">
+<h2>The clinic that ran on paper</h2>
+<p>I go on medical mission trips with my church. One of them took me to a clinic in the Dominican Republic that serves Haitian refugees. They were tracking about 500 patients on paper.</p>
+<p>I thought that was kind of crazy, so I built them a medical records system. I flew back on weekends to work on it at the clinic.</p>
+<figure><img src="img/oaktree-dk.webp" alt="DK at the clinic"><figcaption>At the clinic in the Dominican Republic.</figcaption></figure>
+<p>They've logged over 5,000 visits on it since.</p>
+</template>
+
+<script src="stories.js"></script>
+</body>
+</html>
